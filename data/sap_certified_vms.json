@@ -1,0 +1,4635 @@
+[
+  {
+    "sku_name": "Standard_D2s_v6",
+    "vcpu": 2,
+    "ram_gb": 8,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D4s_v6",
+    "vcpu": 4,
+    "ram_gb": 16,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D8s_v6",
+    "vcpu": 8,
+    "ram_gb": 32,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D16s_v6",
+    "vcpu": 16,
+    "ram_gb": 64,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D32s_v6",
+    "vcpu": 32,
+    "ram_gb": 128,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D48s_v6",
+    "vcpu": 48,
+    "ram_gb": 192,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D64s_v6",
+    "vcpu": 64,
+    "ram_gb": 256,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D96s_v6",
+    "vcpu": 96,
+    "ram_gb": 384,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D128s_v6",
+    "vcpu": 128,
+    "ram_gb": 512,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D2ds_v6",
+    "vcpu": 2,
+    "ram_gb": 8,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D4ds_v6",
+    "vcpu": 4,
+    "ram_gb": 16,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D8ds_v6",
+    "vcpu": 8,
+    "ram_gb": 32,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D16ds_v6",
+    "vcpu": 16,
+    "ram_gb": 64,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D32ds_v6",
+    "vcpu": 32,
+    "ram_gb": 128,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D48ds_v6",
+    "vcpu": 48,
+    "ram_gb": 192,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D64ds_v6",
+    "vcpu": 64,
+    "ram_gb": 256,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D96ds_v6",
+    "vcpu": 96,
+    "ram_gb": 384,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D128ds_v6",
+    "vcpu": 128,
+    "ram_gb": 512,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D2s_v5",
+    "vcpu": 2,
+    "ram_gb": 8,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D4s_v5",
+    "vcpu": 4,
+    "ram_gb": 16,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D8s_v5",
+    "vcpu": 8,
+    "ram_gb": 32,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D16s_v5",
+    "vcpu": 16,
+    "ram_gb": 64,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D32s_v5",
+    "vcpu": 32,
+    "ram_gb": 128,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D48s_v5",
+    "vcpu": 48,
+    "ram_gb": 192,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D64s_v5",
+    "vcpu": 64,
+    "ram_gb": 256,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D96s_v5",
+    "vcpu": 96,
+    "ram_gb": 384,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D2ds_v5",
+    "vcpu": 2,
+    "ram_gb": 8,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D4ds_v5",
+    "vcpu": 4,
+    "ram_gb": 16,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D8ds_v5",
+    "vcpu": 8,
+    "ram_gb": 32,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D16ds_v5",
+    "vcpu": 16,
+    "ram_gb": 64,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D32ds_v5",
+    "vcpu": 32,
+    "ram_gb": 128,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D48ds_v5",
+    "vcpu": 48,
+    "ram_gb": 192,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D64ds_v5",
+    "vcpu": 64,
+    "ram_gb": 256,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D96ds_v5",
+    "vcpu": 96,
+    "ram_gb": 384,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D2as_v6",
+    "vcpu": 2,
+    "ram_gb": 8,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D4as_v6",
+    "vcpu": 4,
+    "ram_gb": 16,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D8as_v6",
+    "vcpu": 8,
+    "ram_gb": 32,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D16as_v6",
+    "vcpu": 16,
+    "ram_gb": 64,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D32as_v6",
+    "vcpu": 32,
+    "ram_gb": 128,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D48as_v6",
+    "vcpu": 48,
+    "ram_gb": 192,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D64as_v6",
+    "vcpu": 64,
+    "ram_gb": 256,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D96as_v6",
+    "vcpu": 96,
+    "ram_gb": 384,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D2ads_v6",
+    "vcpu": 2,
+    "ram_gb": 8,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D4ads_v6",
+    "vcpu": 4,
+    "ram_gb": 16,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D8ads_v6",
+    "vcpu": 8,
+    "ram_gb": 32,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D16ads_v6",
+    "vcpu": 16,
+    "ram_gb": 64,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D32ads_v6",
+    "vcpu": 32,
+    "ram_gb": 128,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D48ads_v6",
+    "vcpu": 48,
+    "ram_gb": 192,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D64ads_v6",
+    "vcpu": 64,
+    "ram_gb": 256,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D96ads_v6",
+    "vcpu": 96,
+    "ram_gb": 384,
+    "series": "D-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D2as_v5",
+    "vcpu": 2,
+    "ram_gb": 8,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D4as_v5",
+    "vcpu": 4,
+    "ram_gb": 16,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D8as_v5",
+    "vcpu": 8,
+    "ram_gb": 32,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D16as_v5",
+    "vcpu": 16,
+    "ram_gb": 64,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D32as_v5",
+    "vcpu": 32,
+    "ram_gb": 128,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D48as_v5",
+    "vcpu": 48,
+    "ram_gb": 192,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D64as_v5",
+    "vcpu": 64,
+    "ram_gb": 256,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D96as_v5",
+    "vcpu": 96,
+    "ram_gb": 384,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D2ads_v5",
+    "vcpu": 2,
+    "ram_gb": 8,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D4ads_v5",
+    "vcpu": 4,
+    "ram_gb": 16,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D8ads_v5",
+    "vcpu": 8,
+    "ram_gb": 32,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D16ads_v5",
+    "vcpu": 16,
+    "ram_gb": 64,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D32ads_v5",
+    "vcpu": 32,
+    "ram_gb": 128,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D48ads_v5",
+    "vcpu": 48,
+    "ram_gb": 192,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D64ads_v5",
+    "vcpu": 64,
+    "ram_gb": 256,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D96ads_v5",
+    "vcpu": 96,
+    "ram_gb": 384,
+    "series": "D-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E2s_v6",
+    "vcpu": 2,
+    "ram_gb": 16,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E4s_v6",
+    "vcpu": 4,
+    "ram_gb": 32,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E8s_v6",
+    "vcpu": 8,
+    "ram_gb": 64,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E16s_v6",
+    "vcpu": 16,
+    "ram_gb": 128,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E20s_v6",
+    "vcpu": 20,
+    "ram_gb": 160,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E32s_v6",
+    "vcpu": 32,
+    "ram_gb": 256,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E48s_v6",
+    "vcpu": 48,
+    "ram_gb": 384,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E64s_v6",
+    "vcpu": 64,
+    "ram_gb": 504,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E96s_v6",
+    "vcpu": 96,
+    "ram_gb": 672,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E128s_v6",
+    "vcpu": 128,
+    "ram_gb": 1024,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E192s_v6",
+    "vcpu": 192,
+    "ram_gb": 1832,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E2ds_v6",
+    "vcpu": 2,
+    "ram_gb": 16,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E4ds_v6",
+    "vcpu": 4,
+    "ram_gb": 32,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E8ds_v6",
+    "vcpu": 8,
+    "ram_gb": 64,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E16ds_v6",
+    "vcpu": 16,
+    "ram_gb": 128,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E20ds_v6",
+    "vcpu": 20,
+    "ram_gb": 160,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E32ds_v6",
+    "vcpu": 32,
+    "ram_gb": 256,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E48ds_v6",
+    "vcpu": 48,
+    "ram_gb": 384,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E64ds_v6",
+    "vcpu": 64,
+    "ram_gb": 504,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E96ds_v6",
+    "vcpu": 96,
+    "ram_gb": 672,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E128ds_v6",
+    "vcpu": 128,
+    "ram_gb": 1024,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E192ds_v6",
+    "vcpu": 192,
+    "ram_gb": 1832,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E2s_v5",
+    "vcpu": 2,
+    "ram_gb": 16,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E4s_v5",
+    "vcpu": 4,
+    "ram_gb": 32,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E8s_v5",
+    "vcpu": 8,
+    "ram_gb": 64,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E16s_v5",
+    "vcpu": 16,
+    "ram_gb": 128,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E20s_v5",
+    "vcpu": 20,
+    "ram_gb": 160,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E32s_v5",
+    "vcpu": 32,
+    "ram_gb": 256,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E48_v5",
+    "vcpu": 48,
+    "ram_gb": 384,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E64s_v5",
+    "vcpu": 64,
+    "ram_gb": 512,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E96s_v5",
+    "vcpu": 96,
+    "ram_gb": 672,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E2ds_v5",
+    "vcpu": 2,
+    "ram_gb": 16,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E4ds_v5",
+    "vcpu": 4,
+    "ram_gb": 32,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E8ds_v5",
+    "vcpu": 8,
+    "ram_gb": 64,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E16ds_v5",
+    "vcpu": 16,
+    "ram_gb": 128,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E20ds_v5",
+    "vcpu": 20,
+    "ram_gb": 160,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E32ds_v5",
+    "vcpu": 32,
+    "ram_gb": 256,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E48ds_v5",
+    "vcpu": 48,
+    "ram_gb": 384,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E64ds_v5",
+    "vcpu": 64,
+    "ram_gb": 432,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E96ds_v5",
+    "vcpu": 96,
+    "ram_gb": 672,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E2as_v5",
+    "vcpu": 2,
+    "ram_gb": 16,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E4as_v5",
+    "vcpu": 4,
+    "ram_gb": 32,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E8as_v5",
+    "vcpu": 8,
+    "ram_gb": 64,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E16as_v5",
+    "vcpu": 16,
+    "ram_gb": 128,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E20as_v5",
+    "vcpu": 20,
+    "ram_gb": 160,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E32as_v5",
+    "vcpu": 32,
+    "ram_gb": 256,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E48as_v5",
+    "vcpu": 48,
+    "ram_gb": 384,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E64as_v5",
+    "vcpu": 64,
+    "ram_gb": 512,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E96as_v5",
+    "vcpu": 96,
+    "ram_gb": 672,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E2ads_v5",
+    "vcpu": 2,
+    "ram_gb": 16,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E4ads_v5",
+    "vcpu": 4,
+    "ram_gb": 32,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E8ads_v5",
+    "vcpu": 8,
+    "ram_gb": 64,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E16ads_v5",
+    "vcpu": 16,
+    "ram_gb": 128,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E20ads_v5",
+    "vcpu": 20,
+    "ram_gb": 160,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E32ads_v5",
+    "vcpu": 32,
+    "ram_gb": 256,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E48ads_v5",
+    "vcpu": 48,
+    "ram_gb": 384,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E64ads_v5",
+    "vcpu": 64,
+    "ram_gb": 512,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E96ads_v5",
+    "vcpu": 96,
+    "ram_gb": 672,
+    "series": "E-series",
+    "generation": "v5",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E2as_v6",
+    "vcpu": 2,
+    "ram_gb": 16,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E4as_v6",
+    "vcpu": 4,
+    "ram_gb": 32,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E8as_v6",
+    "vcpu": 8,
+    "ram_gb": 64,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E16as_v6",
+    "vcpu": 16,
+    "ram_gb": 128,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E20as_v6",
+    "vcpu": 20,
+    "ram_gb": 160,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E32as_v6",
+    "vcpu": 32,
+    "ram_gb": 256,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E48as_v6",
+    "vcpu": 48,
+    "ram_gb": 384,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E64as_v6",
+    "vcpu": 64,
+    "ram_gb": 512,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E96as_v6",
+    "vcpu": 96,
+    "ram_gb": 768,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E2ads_v6",
+    "vcpu": 2,
+    "ram_gb": 16,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E4ads_v6",
+    "vcpu": 4,
+    "ram_gb": 32,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E8ads_v6",
+    "vcpu": 8,
+    "ram_gb": 64,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E16ads_v6",
+    "vcpu": 16,
+    "ram_gb": 128,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E20ads_v6",
+    "vcpu": 20,
+    "ram_gb": 160,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E32ads_v6",
+    "vcpu": 32,
+    "ram_gb": 256,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E48ads_v6",
+    "vcpu": 48,
+    "ram_gb": 384,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E64ads_v6",
+    "vcpu": 64,
+    "ram_gb": 512,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E96ads_v6",
+    "vcpu": 96,
+    "ram_gb": 768,
+    "series": "E-series",
+    "generation": "v6",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M12s_v3",
+    "vcpu": 12,
+    "ram_gb": 240,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M24s_v3",
+    "vcpu": 24,
+    "ram_gb": 480,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M48s_1_v3",
+    "vcpu": 48,
+    "ram_gb": 974,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M96s_1_v3",
+    "vcpu": 96,
+    "ram_gb": 974,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M96s_2_v3",
+    "vcpu": 96,
+    "ram_gb": 1946,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M176s_3_v3",
+    "vcpu": 176,
+    "ram_gb": 2794,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M176s_4_v3",
+    "vcpu": 176,
+    "ram_gb": 3750,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M12ds_v3",
+    "vcpu": 12,
+    "ram_gb": 240,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M24ds_v3",
+    "vcpu": 24,
+    "ram_gb": 480,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M48ds_1_v3",
+    "vcpu": 48,
+    "ram_gb": 974,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M96ds_1_v3",
+    "vcpu": 96,
+    "ram_gb": 974,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M96ds_2_v3",
+    "vcpu": 96,
+    "ram_gb": 1946,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M176ds_3_v3",
+    "vcpu": 176,
+    "ram_gb": 2794,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M176ds_4_v3",
+    "vcpu": 176,
+    "ram_gb": 3892,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M16bs_v3",
+    "vcpu": 16,
+    "ram_gb": 128,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M32bs_v3",
+    "vcpu": 32,
+    "ram_gb": 256,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M48bs_v3",
+    "vcpu": 48,
+    "ram_gb": 384,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M64bs_v3",
+    "vcpu": 64,
+    "ram_gb": 512,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M96bs_v3",
+    "vcpu": 96,
+    "ram_gb": 768,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M128bs_v3",
+    "vcpu": 128,
+    "ram_gb": 1024,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M176bs_v3",
+    "vcpu": 176,
+    "ram_gb": 1536,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M16bds_v3",
+    "vcpu": 16,
+    "ram_gb": 128,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M32bds_v3",
+    "vcpu": 32,
+    "ram_gb": 256,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M48bds_v3",
+    "vcpu": 48,
+    "ram_gb": 384,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M64bds_v3",
+    "vcpu": 64,
+    "ram_gb": 512,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M64bds_1_v3",
+    "vcpu": 64,
+    "ram_gb": 1397,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M96bds_v3",
+    "vcpu": 96,
+    "ram_gb": 768,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M96bds_2_v3",
+    "vcpu": 96,
+    "ram_gb": 1946,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M128bds_v3",
+    "vcpu": 128,
+    "ram_gb": 1024,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M128bds_3_v3",
+    "vcpu": 128,
+    "ram_gb": 2794,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M176bds_v3",
+    "vcpu": 176,
+    "ram_gb": 1536,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M176bds_4_v3",
+    "vcpu": 176,
+    "ram_gb": 3892,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M416(d)s_6_v3",
+    "vcpu": 416,
+    "ram_gb": 5696,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M416(d)s_8_v3",
+    "vcpu": 416,
+    "ram_gb": 7600,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M624(d)s_12_v3",
+    "vcpu": 624,
+    "ram_gb": 11400,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M832i(d)s_12_v3",
+    "vcpu": 832,
+    "ram_gb": 14000,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M832i(d)s_16_v3",
+    "vcpu": 832,
+    "ram_gb": 15200,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M1792ixds_32_v3",
+    "vcpu": 1792,
+    "ram_gb": 30400,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M896ixds_32_v3",
+    "vcpu": 896,
+    "ram_gb": 30400,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M8ms",
+    "vcpu": 8,
+    "ram_gb": 219,
+    "series": "M-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M16ms",
+    "vcpu": 16,
+    "ram_gb": 438,
+    "series": "M-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M32ts",
+    "vcpu": 32,
+    "ram_gb": 192,
+    "series": "M-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M32ls",
+    "vcpu": 32,
+    "ram_gb": 256,
+    "series": "M-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M32ms",
+    "vcpu": 32,
+    "ram_gb": 875,
+    "series": "M-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M64s",
+    "vcpu": 64,
+    "ram_gb": 1024,
+    "series": "M-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M64ls",
+    "vcpu": 64,
+    "ram_gb": 512,
+    "series": "M-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M64ms",
+    "vcpu": 64,
+    "ram_gb": 1792,
+    "series": "M-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M128s",
+    "vcpu": 128,
+    "ram_gb": 2048,
+    "series": "M-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M128ms",
+    "vcpu": 128,
+    "ram_gb": 3892,
+    "series": "M-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M176s",
+    "vcpu": 176,
+    "ram_gb": 1536,
+    "series": "M-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M192ds_v3",
+    "vcpu": 192,
+    "ram_gb": 1024,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M192s_v3",
+    "vcpu": 192,
+    "ram_gb": 2048,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M192ms_v3",
+    "vcpu": 192,
+    "ram_gb": 5600,
+    "series": "M-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M208s_v2",
+    "vcpu": 208,
+    "ram_gb": 2850,
+    "series": "Mv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M208ms_v2",
+    "vcpu": 208,
+    "ram_gb": 5700,
+    "series": "Mv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M416s_v2",
+    "vcpu": 416,
+    "ram_gb": 5700,
+    "series": "Mv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M416ms_v2",
+    "vcpu": 416,
+    "ram_gb": 11400,
+    "series": "Mv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M416_6ms_v2",
+    "vcpu": 416,
+    "ram_gb": 7600,
+    "series": "Mv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M416_8_v2",
+    "vcpu": 416,
+    "ram_gb": 7600,
+    "series": "Mv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M416_6ms_v2",
+    "vcpu": 416,
+    "ram_gb": 11400,
+    "series": "Mv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M832ixs",
+    "vcpu": 832,
+    "ram_gb": 15200,
+    "series": "Mv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M32ms_v2",
+    "vcpu": 32,
+    "ram_gb": 875,
+    "series": "Msv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M64s_v2",
+    "vcpu": 64,
+    "ram_gb": 1024,
+    "series": "Msv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M64ms_v2",
+    "vcpu": 64,
+    "ram_gb": 1792,
+    "series": "Msv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M128s_v2",
+    "vcpu": 128,
+    "ram_gb": 2048,
+    "series": "Msv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M128ms_v2",
+    "vcpu": 128,
+    "ram_gb": 3892,
+    "series": "Msv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M192is_v2",
+    "vcpu": 192,
+    "ram_gb": 2048,
+    "series": "Msv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M192ims_v2",
+    "vcpu": 192,
+    "ram_gb": 4096,
+    "series": "Msv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M420ixs_v2",
+    "vcpu": 420,
+    "ram_gb": 21675,
+    "series": "Msv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M832ixs_v2",
+    "vcpu": 832,
+    "ram_gb": 23088,
+    "series": "Msv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M32dms_v2",
+    "vcpu": 32,
+    "ram_gb": 875,
+    "series": "Mdsv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M64ds_v2",
+    "vcpu": 64,
+    "ram_gb": 1024,
+    "series": "Mdsv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M64dms_v2",
+    "vcpu": 64,
+    "ram_gb": 1792,
+    "series": "Mdsv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M128ds_v2",
+    "vcpu": 128,
+    "ram_gb": 2048,
+    "series": "Mdsv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M128dms_v2",
+    "vcpu": 128,
+    "ram_gb": 3892,
+    "series": "Mdsv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_M192ids_v2",
+    "vcpu": 192,
+    "ram_gb": 2048,
+    "series": "Mdsv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_M192idms_v2",
+    "vcpu": 192,
+    "ram_gb": 4096,
+    "series": "Mdsv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "hana"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_GS1",
+    "vcpu": 2,
+    "ram_gb": 28,
+    "series": "GS-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_GS2",
+    "vcpu": 4,
+    "ram_gb": 56,
+    "series": "GS-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_GS3",
+    "vcpu": 8,
+    "ram_gb": 112,
+    "series": "GS-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_GS4",
+    "vcpu": 16,
+    "ram_gb": 224,
+    "series": "GS-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_GS5",
+    "vcpu": 32,
+    "ram_gb": 448,
+    "series": "GS-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_A5",
+    "vcpu": 2,
+    "ram_gb": 14,
+    "series": "A-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_A6",
+    "vcpu": 4,
+    "ram_gb": 28,
+    "series": "A-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_A7",
+    "vcpu": 8,
+    "ram_gb": 56,
+    "series": "A-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_A8",
+    "vcpu": 8,
+    "ram_gb": 56,
+    "series": "A-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_A10",
+    "vcpu": 8,
+    "ram_gb": 56,
+    "series": "A-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_A9",
+    "vcpu": 16,
+    "ram_gb": 112,
+    "series": "A-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_A11",
+    "vcpu": 16,
+    "ram_gb": 112,
+    "series": "A-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": true
+  },
+  {
+    "sku_name": "Standard_D11",
+    "vcpu": 2,
+    "ram_gb": 14,
+    "series": "D-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D12",
+    "vcpu": 4,
+    "ram_gb": 28,
+    "series": "D-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D13",
+    "vcpu": 8,
+    "ram_gb": 56,
+    "series": "D-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D14",
+    "vcpu": 16,
+    "ram_gb": 112,
+    "series": "D-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_DS11",
+    "vcpu": 2,
+    "ram_gb": 14,
+    "series": "DS-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_DS12",
+    "vcpu": 4,
+    "ram_gb": 28,
+    "series": "DS-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_DS13",
+    "vcpu": 8,
+    "ram_gb": 56,
+    "series": "DS-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_DS14",
+    "vcpu": 16,
+    "ram_gb": 112,
+    "series": "DS-series",
+    "generation": "v1",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_DS1_v2",
+    "vcpu": 2,
+    "ram_gb": 14,
+    "series": "DSv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_DS12_v2",
+    "vcpu": 4,
+    "ram_gb": 28,
+    "series": "DSv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_DS13_v2",
+    "vcpu": 8,
+    "ram_gb": 56,
+    "series": "DSv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_DS14_v2",
+    "vcpu": 16,
+    "ram_gb": 112,
+    "series": "DSv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_DS15_v2",
+    "vcpu": 20,
+    "ram_gb": 140,
+    "series": "DSv2-series",
+    "generation": "v2",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server",
+      "db_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D2s_v3",
+    "vcpu": 2,
+    "ram_gb": 8,
+    "series": "DSv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D4s_v3",
+    "vcpu": 4,
+    "ram_gb": 16,
+    "series": "DSv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D8s_v3",
+    "vcpu": 8,
+    "ram_gb": 32,
+    "series": "DSv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D16s_v3",
+    "vcpu": 16,
+    "ram_gb": 64,
+    "series": "DSv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D32s_v3",
+    "vcpu": 32,
+    "ram_gb": 128,
+    "series": "DSv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D48s_v3",
+    "vcpu": 48,
+    "ram_gb": 192,
+    "series": "DSv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D64s_v3",
+    "vcpu": 64,
+    "ram_gb": 256,
+    "series": "DSv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E2a_s_v4",
+    "vcpu": 2,
+    "ram_gb": 16,
+    "series": "Easv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E4a_s_v4",
+    "vcpu": 4,
+    "ram_gb": 32,
+    "series": "Easv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E8a_s_v4",
+    "vcpu": 8,
+    "ram_gb": 64,
+    "series": "Easv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E16a_s_v4",
+    "vcpu": 16,
+    "ram_gb": 128,
+    "series": "Easv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E20a_s_v4",
+    "vcpu": 20,
+    "ram_gb": 160,
+    "series": "Easv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E32a_s_v4",
+    "vcpu": 32,
+    "ram_gb": 256,
+    "series": "Easv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E48a_s_v4",
+    "vcpu": 48,
+    "ram_gb": 384,
+    "series": "Easv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E64a_s_v4",
+    "vcpu": 64,
+    "ram_gb": 512,
+    "series": "Easv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E96a_s_v4",
+    "vcpu": 96,
+    "ram_gb": 672,
+    "series": "Easv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D2a_s_v4",
+    "vcpu": 2,
+    "ram_gb": 8,
+    "series": "Dasv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D4a_s_v4",
+    "vcpu": 4,
+    "ram_gb": 16,
+    "series": "Dasv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D8a_s_v4",
+    "vcpu": 8,
+    "ram_gb": 32,
+    "series": "Dasv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D16a_s_v4",
+    "vcpu": 16,
+    "ram_gb": 64,
+    "series": "Dasv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D32a_s_v4",
+    "vcpu": 32,
+    "ram_gb": 128,
+    "series": "Dasv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D48a_s_v4",
+    "vcpu": 48,
+    "ram_gb": 192,
+    "series": "Dasv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D64a_s_v4",
+    "vcpu": 64,
+    "ram_gb": 256,
+    "series": "Dasv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D96a_s_v4",
+    "vcpu": 96,
+    "ram_gb": 384,
+    "series": "Dasv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D2d_s_v4",
+    "vcpu": 2,
+    "ram_gb": 8,
+    "series": "Ddsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D4d_s_v4",
+    "vcpu": 4,
+    "ram_gb": 16,
+    "series": "Ddsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D8d_s_v4",
+    "vcpu": 8,
+    "ram_gb": 32,
+    "series": "Ddsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D16d_s_v4",
+    "vcpu": 16,
+    "ram_gb": 64,
+    "series": "Ddsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D32d_s_v4",
+    "vcpu": 32,
+    "ram_gb": 128,
+    "series": "Ddsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D48d_s_v4",
+    "vcpu": 48,
+    "ram_gb": 192,
+    "series": "Ddsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_D64d_s_v4",
+    "vcpu": 64,
+    "ram_gb": 256,
+    "series": "Ddsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "app_server"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E2d_s_v4",
+    "vcpu": 2,
+    "ram_gb": 16,
+    "series": "Edsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E4d_s_v4",
+    "vcpu": 4,
+    "ram_gb": 32,
+    "series": "Edsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E8d_s_v4",
+    "vcpu": 8,
+    "ram_gb": 64,
+    "series": "Edsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E16d_s_v4",
+    "vcpu": 16,
+    "ram_gb": 128,
+    "series": "Edsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E20d_s_v4",
+    "vcpu": 20,
+    "ram_gb": 160,
+    "series": "Edsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E32d_s_v4",
+    "vcpu": 32,
+    "ram_gb": 256,
+    "series": "Edsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E48d_s_v4",
+    "vcpu": 48,
+    "ram_gb": 384,
+    "series": "Edsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E64d_s_v4",
+    "vcpu": 64,
+    "ram_gb": 504,
+    "series": "Edsv4-series",
+    "generation": "v4",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E2s_v3",
+    "vcpu": 2,
+    "ram_gb": 16,
+    "series": "Esv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E4s_v3",
+    "vcpu": 4,
+    "ram_gb": 32,
+    "series": "Esv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E8-4s_v3",
+    "vcpu": 4,
+    "ram_gb": 64,
+    "series": "Esv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E8s_v3",
+    "vcpu": 8,
+    "ram_gb": 64,
+    "series": "Esv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E16s_v3",
+    "vcpu": 16,
+    "ram_gb": 128,
+    "series": "Esv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E20s_v3",
+    "vcpu": 20,
+    "ram_gb": 160,
+    "series": "Esv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E32s_v3",
+    "vcpu": 32,
+    "ram_gb": 256,
+    "series": "Esv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E48s_v3",
+    "vcpu": 48,
+    "ram_gb": 384,
+    "series": "Esv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  },
+  {
+    "sku_name": "Standard_E64s_v3",
+    "vcpu": 64,
+    "ram_gb": 432,
+    "series": "Esv3-series",
+    "generation": "v3",
+    "os_support": [
+      "Windows",
+      "Linux"
+    ],
+    "workload_types": [
+      "db_server",
+      "memory_intensive"
+    ],
+    "retired": false
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "description": "Monthly OS licensing costs per vCPU in USD",
+  "last_updated": "2024-10-28",
+  "reference_vm": "D4s_v6 (4 vCPU) used for calculating per-vCPU costs",
+  "licensing_costs": {
+    "windows": {
+      "cost_per_vcpu": 33.58,
+      "description": "Windows Server licensing"
+    },
+    "rhel": {
+      "cost_per_vcpu": 10.51,
+      "description": "Red Hat Enterprise Linux",
+      "aliases": ["red hat", "red hat enterprise linux"]
+    },
+    "rhel_for_sap": {
+      "cost_per_vcpu": 16.43,
+      "description": "RHEL for SAP with High Availability",
+      "aliases": ["rhel sap", "red hat for sap", "rhel for sap"]
+    },
+    "suse": {
+      "cost_per_vcpu": 0.0,
+      "description": "SUSE Linux Enterprise Server (Standard)",
+      "aliases": ["sles", "suse linux"]
+    },
+    "suse_for_sap": {
+      "cost_per_vcpu": 0.0,
+      "flat_cost_per_vm": 300.0,
+      "is_flat_fee": true,
+      "description": "SUSE Linux Enterprise for SAP + 24/7 Support (Flat $300/VM/month)",
+      "aliases": ["sles for sap", "suse sap"]
+    },
+    "linux": {
+      "cost_per_vcpu": 0.0,
+      "description": "Free Linux distributions",
+      "aliases": ["ubuntu", "debian", "oracle linux", "centos"]
+    }
+  }
+}

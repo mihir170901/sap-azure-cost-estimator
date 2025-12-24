@@ -1,0 +1,10 @@
+# Core dependencies with pinned versions for Streamlit Cloud deployment
+# Last updated: 2025-12-24
+
+streamlit==1.46.0
+pandas==2.3.0
+openpyxl==3.1.5
+openai==1.99.9
+requests==2.32.4
+python-dotenv==1.1.1
+plotly==6.3.1

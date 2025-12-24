@@ -1,0 +1,255 @@
+{
+  "metadata": {
+    "description": "Storage mapping configuration for SAP workloads on Azure",
+    "source": "Managed Disk Mapping for HANA VMs on Azure-AWS.xlsx",
+    "last_updated": "2025-01-30",
+    "version": "1.0"
+  },
+  "configuration": {
+    "default_growth_factor_non_hana_db": 1.1,
+    "default_growth_factor_app_vm": 1.0,
+    "prefer_single_disk_for_non_hana": true,
+    "region": "northeurope",
+    "currency": "USD"
+  },
+  "disk_sku_reference": {
+    "premium_ssd": {
+      "P6": {"size_gb": 64, "type": "Premium_LRS"},
+      "P10": {"size_gb": 128, "type": "Premium_LRS"},
+      "P15": {"size_gb": 256, "type": "Premium_LRS"},
+      "P20": {"size_gb": 512, "type": "Premium_LRS"},
+      "P30": {"size_gb": 1024, "type": "Premium_LRS"},
+      "P40": {"size_gb": 2048, "type": "Premium_LRS"},
+      "P50": {"size_gb": 4096, "type": "Premium_LRS"},
+      "P60": {"size_gb": 8192, "type": "Premium_LRS"},
+      "P602": {"size_gb": 8192, "type": "Premium_LRS"},
+      "P70": {"size_gb": 16384, "type": "Premium_LRS"},
+      "P80": {"size_gb": 32768, "type": "Premium_LRS"}
+    },
+    "standard_ssd": {
+      "E1": {"size_gb": 4, "type": "StandardSSD_LRS"},
+      "E2": {"size_gb": 8, "type": "StandardSSD_LRS"},
+      "E3": {"size_gb": 16, "type": "StandardSSD_LRS"},
+      "E4": {"size_gb": 32, "type": "StandardSSD_LRS"},
+      "E6": {"size_gb": 64, "type": "StandardSSD_LRS"},
+      "E10": {"size_gb": 128, "type": "StandardSSD_LRS"},
+      "E15": {"size_gb": 256, "type": "StandardSSD_LRS"},
+      "E20": {"size_gb": 512, "type": "StandardSSD_LRS"},
+      "E30": {"size_gb": 1024, "type": "StandardSSD_LRS"},
+      "E40": {"size_gb": 2048, "type": "StandardSSD_LRS"},
+      "E50": {"size_gb": 4096, "type": "StandardSSD_LRS"},
+      "E60": {"size_gb": 8192, "type": "StandardSSD_LRS"},
+      "E70": {"size_gb": 16384, "type": "StandardSSD_LRS"},
+      "E80": {"size_gb": 32768, "type": "StandardSSD_LRS"}
+    }
+  },
+  "hana_storage_configurations": [
+    {
+      "total_storage_gb": 1088,
+      "vm_sku_examples": ["M32ts"],
+      "ram_range": "192 GiB",
+      "disks": {
+        "hana_data": {"spec": "4 x P6", "total_size_gb": 256},
+        "hana_log": {"spec": "3 x P10", "total_size_gb": 384},
+        "hana_shared": {"spec": "1 x P15", "total_size_gb": 256},
+        "root_swap": {"spec": "1 x P6", "total_size_gb": 64},
+        "usr_sap": {"spec": "1 x P6", "total_size_gb": 64},
+        "os_disk": {"spec": "1 x P6", "total_size_gb": 64}
+      }
+    },
+    {
+      "total_storage_gb": 1088,
+      "vm_sku_examples": ["M32ls"],
+      "ram_range": "256 GiB",
+      "disks": {
+        "hana_data": {"spec": "4 x P6", "total_size_gb": 256},
+        "hana_log": {"spec": "3 x P10", "total_size_gb": 384},
+        "hana_shared": {"spec": "1 x P15", "total_size_gb": 256},
+        "root_swap": {"spec": "1 x P6", "total_size_gb": 64},
+        "usr_sap": {"spec": "1 x P6", "total_size_gb": 64},
+        "os_disk": {"spec": "1 x P6", "total_size_gb": 64}
+      }
+    },
+    {
+      "total_storage_gb": 1600,
+      "vm_sku_examples": ["M64ls"],
+      "ram_range": "512 GiB",
+      "disks": {
+        "hana_data": {"spec": "4 x P10", "total_size_gb": 512},
+        "hana_log": {"spec": "3 x P10", "total_size_gb": 384},
+        "hana_shared": {"spec": "1 x P20", "total_size_gb": 512},
+        "root_swap": {"spec": "1 x P6", "total_size_gb": 64},
+        "usr_sap": {"spec": "1 x P6", "total_size_gb": 64},
+        "os_disk": {"spec": "1 x P6", "total_size_gb": 64}
+      }
+    },
+    {
+      "total_storage_gb": 3008,
+      "vm_sku_examples": ["M32dms_v2", "M48ds_1_v3", "M96ds_1_v3", "M64s", "M64ds_v2"],
+      "ram_range": "875-1024 GiB",
+      "disks": {
+        "hana_data": {"spec": "4 x P15", "total_size_gb": 1024},
+        "hana_log": {"spec": "3 x P15", "total_size_gb": 768},
+        "hana_shared": {"spec": "1 x P30", "total_size_gb": 1024},
+        "root_swap": {"spec": "1 x P6", "total_size_gb": 64},
+        "usr_sap": {"spec": "1 x P6", "total_size_gb": 64},
+        "os_disk": {"spec": "1 x P6", "total_size_gb": 64}
+      }
+    },
+    {
+      "total_storage_gb": 4032,
+      "vm_sku_examples": ["M64ms", "M64dms_v2"],
+      "ram_range": "1792 GiB",
+      "disks": {
+        "hana_data": {"spec": "4 x P20", "total_size_gb": 2048},
+        "hana_log": {"spec": "3 x P15", "total_size_gb": 768},
+        "hana_shared": {"spec": "1 x P30", "total_size_gb": 1024},
+        "root_swap": {"spec": "1 x P6", "total_size_gb": 64},
+        "usr_sap": {"spec": "1 x P6", "total_size_gb": 64},
+        "os_disk": {"spec": "1 x P6", "total_size_gb": 64}
+      }
+    },
+    {
+      "total_storage_gb": 4096,
+      "vm_sku_examples": ["M96ds_2_v3", "M128s", "M128ds_v2", "M192ids_v2"],
+      "ram_range": "1946-2048 GiB",
+      "disks": {
+        "hana_data": {"spec": "4 x P20", "total_size_gb": 2048},
+        "hana_log": {"spec": "3 x P15", "total_size_gb": 768},
+        "hana_shared": {"spec": "1 x P30", "total_size_gb": 1024},
+        "root_swap": {"spec": "1 x P10", "total_size_gb": 128},
+        "usr_sap": {"spec": "1 x P6", "total_size_gb": 64},
+        "os_disk": {"spec": "1 x P6", "total_size_gb": 64}
+      }
+    },
+    {
+      "total_storage_gb": 6144,
+      "vm_sku_examples": ["M128ms", "M128dms_v2", "M176ds_3_v3", "M176ds_4_v3", "M192idms_v2", "M208s_v2"],
+      "ram_range": "2794-4096 GiB",
+      "disks": {
+        "hana_data": {"spec": "4 x P30", "total_size_gb": 4096},
+        "hana_log": {"spec": "3 x P15", "total_size_gb": 768},
+        "hana_shared": {"spec": "1 x P30", "total_size_gb": 1024},
+        "root_swap": {"spec": "1 x P10", "total_size_gb": 128},
+        "usr_sap": {"spec": "1 x P6", "total_size_gb": 64},
+        "os_disk": {"spec": "1 x P6", "total_size_gb": 64}
+      }
+    },
+    {
+      "total_storage_gb": 10240,
+      "vm_sku_examples": ["M208ms_v2", "M416ds_6_v3", "M416s_v2"],
+      "ram_range": "5696-5700 GiB",
+      "disks": {
+        "hana_data": {"spec": "4 x P40", "total_size_gb": 8192},
+        "hana_log": {"spec": "3 x P15", "total_size_gb": 768},
+        "hana_shared": {"spec": "1 x P30", "total_size_gb": 1024},
+        "root_swap": {"spec": "1 x P10", "total_size_gb": 128},
+        "usr_sap": {"spec": "1 x P6", "total_size_gb": 64},
+        "os_disk": {"spec": "1 x P6", "total_size_gb": 64}
+      }
+    },
+    {
+      "total_storage_gb": 18432,
+      "vm_sku_examples": ["M624ds_12_v3", "M832ds_12_v3"],
+      "ram_range": "11400 GiB",
+      "disks": {
+        "hana_data": {"spec": "4 x P50", "total_size_gb": 16384},
+        "hana_log": {"spec": "3 x P15", "total_size_gb": 768},
+        "hana_shared": {"spec": "1 x P30", "total_size_gb": 1024},
+        "root_swap": {"spec": "1 x P10", "total_size_gb": 128},
+        "usr_sap": {"spec": "1 x P6", "total_size_gb": 64},
+        "os_disk": {"spec": "1 x P6", "total_size_gb": 64}
+      }
+    },
+    {
+      "total_storage_gb": 36096,
+      "vm_sku_examples": ["M832ixs1", "M832ids_16_v3", "M832ixs_v2", "M896ixds_32_v3", "M1792ixds_32_v3"],
+      "ram_range": "14902-30400 GiB",
+      "disks": {
+        "hana_data": {"spec": "4 x P602", "total_size_gb": 32768},
+        "hana_log": {"spec": "4 x P20", "total_size_gb": 2048},
+        "hana_shared": {"spec": "1 x P30", "total_size_gb": 1024},
+        "root_swap": {"spec": "1 x P10", "total_size_gb": 128},
+        "usr_sap": {"spec": "1 x P6", "total_size_gb": 64},
+        "os_disk": {"spec": "1 x P6", "total_size_gb": 64}
+      }
+    }
+  ],
+  "application_server_base_configurations": [
+    {
+      "min_ram_gb": 96,
+      "max_ram_gb": 999999,
+      "disks": {
+        "os_disk": {"sku": "P6", "logical_size_gb": 64, "actual_size_gb": 64, "type": "Premium_LRS"},
+        "swap_fs": {"logical_size_gb": 256, "actual_size_gb": 256, "type": "StandardSSD_LRS"},
+        "usr_sap": {"logical_size_gb": 100, "actual_size_gb": 128, "type": "StandardSSD_LRS"},
+        "sap_mnt": {"logical_size_gb": 50, "actual_size_gb": 64, "type": "StandardSSD_LRS"},
+        "interface": {"logical_size_gb": 100, "actual_size_gb": 128, "type": "StandardSSD_LRS"}
+      },
+      "total_logical_gb": 570,
+      "total_provisioned_gb": 640
+    },
+    {
+      "min_ram_gb": 48,
+      "max_ram_gb": 95,
+      "disks": {
+        "os_disk": {"sku": "P6", "logical_size_gb": 64, "actual_size_gb": 64, "type": "Premium_LRS"},
+        "swap_fs": {"logical_size_gb": 128, "actual_size_gb": 128, "type": "StandardSSD_LRS"},
+        "usr_sap": {"logical_size_gb": 100, "actual_size_gb": 128, "type": "StandardSSD_LRS"},
+        "sap_mnt": {"logical_size_gb": 50, "actual_size_gb": 64, "type": "StandardSSD_LRS"},
+        "interface": {"logical_size_gb": 100, "actual_size_gb": 128, "type": "StandardSSD_LRS"}
+      },
+      "total_logical_gb": 442,
+      "total_provisioned_gb": 512
+    },
+    {
+      "min_ram_gb": 24,
+      "max_ram_gb": 47,
+      "disks": {
+        "os_disk": {"sku": "P6", "logical_size_gb": 64, "actual_size_gb": 64, "type": "Premium_LRS"},
+        "swap_fs": {"logical_size_gb": 64, "actual_size_gb": 64, "type": "StandardSSD_LRS"},
+        "usr_sap": {"logical_size_gb": 100, "actual_size_gb": 128, "type": "StandardSSD_LRS"},
+        "sap_mnt": {"logical_size_gb": 50, "actual_size_gb": 64, "type": "StandardSSD_LRS"},
+        "interface": {"logical_size_gb": 100, "actual_size_gb": 128, "type": "StandardSSD_LRS"}
+      },
+      "total_logical_gb": 378,
+      "total_provisioned_gb": 448
+    },
+    {
+      "min_ram_gb": 12,
+      "max_ram_gb": 23,
+      "disks": {
+        "os_disk": {"sku": "P6", "logical_size_gb": 64, "actual_size_gb": 64, "type": "Premium_LRS"},
+        "swap_fs": {"logical_size_gb": 32, "actual_size_gb": 32, "type": "StandardSSD_LRS"},
+        "usr_sap": {"logical_size_gb": 100, "actual_size_gb": 128, "type": "StandardSSD_LRS"},
+        "sap_mnt": {"logical_size_gb": 50, "actual_size_gb": 64, "type": "StandardSSD_LRS"},
+        "interface": {"logical_size_gb": 100, "actual_size_gb": 128, "type": "StandardSSD_LRS"}
+      },
+      "total_logical_gb": 346,
+      "total_provisioned_gb": 416
+    },
+    {
+      "min_ram_gb": 0,
+      "max_ram_gb": 11,
+      "disks": {
+        "os_disk": {"sku": "P6", "logical_size_gb": 64, "actual_size_gb": 64, "type": "Premium_LRS"},
+        "swap_fs": {"logical_size_gb": 16, "actual_size_gb": 16, "type": "StandardSSD_LRS"},
+        "usr_sap": {"logical_size_gb": 100, "actual_size_gb": 128, "type": "StandardSSD_LRS"},
+        "sap_mnt": {"logical_size_gb": 50, "actual_size_gb": 64, "type": "StandardSSD_LRS"},
+        "interface": {"logical_size_gb": 100, "actual_size_gb": 128, "type": "StandardSSD_LRS"}
+      },
+      "total_logical_gb": 330,
+      "total_provisioned_gb": 400
+    }
+  ],
+  "swap_fs_calculation_rules": {
+    "description": "SWAP FS size calculation based on RAM for app servers",
+    "rules": [
+      {"min_ram_gb": 96, "max_ram_gb": 999999, "swap_size_gb": 256},
+      {"min_ram_gb": 48, "max_ram_gb": 95, "swap_size_gb": 128},
+      {"min_ram_gb": 24, "max_ram_gb": 47, "swap_size_gb": 64},
+      {"min_ram_gb": 12, "max_ram_gb": 23, "swap_size_gb": 32},
+      {"min_ram_gb": 0, "max_ram_gb": 11, "swap_size_gb": 16}
+    ]
+  }
+}
